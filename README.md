@@ -1,47 +1,9 @@
-DÚR·KROS — Duelo de Arcanos
-===========================
+**DÚR·KROS — Duelo de Arcanos**
 
-Un juego de cartas, tablero hexagonal y magia táctica — en un solo archivo HTML,
-y también como APK para Android.
+Forja a tu propio Arcano y enfrenta su magia a la de otros en el Campo Mágico Fundamental.
 
-Eres un mago del Collegium de Amsalor. Forja tu arcano, elige tu rama, construye tu mazo
-y baja al Círculo: un tablero de 37 hexágonos donde cada decisión —dónde te mueves, cuándo
-gastas tu Kros, qué hechizo lanzas— pesa.
+En DÚR·KROS no eliges una clase prefabricada. Escribes la biografía de tu magia. Decides cómo nació tu poder (si brotó solo desde el nacimiento, si fue arrancado por un ritual peligroso o si lo obtuviste mediante un pacto), qué juramento rige el eje de toda tu hechicería y a qué rama te entregas: la Luz que sobrevive y desgasta, la Oscuridad que corrompe y golpea con fuerza, la Cuatrielemental que equilibra agua, tierra, aire y fuego, la Ecolalia que multiplica y resuena, la Neuromancia que domina la mente o la Anti-Magia que niega todo lo demás. Cada elección cambia cómo pagas tus hechizos, cómo resistes y cómo presionas al rival.
 
-Qué es
-------
+Construye un mazo de exactamente 20 cartas. Mezcla ofensivas, defensivas, curaciones, esbirros, eventos y objetos, siempre atento a los costes en Kros, a los niveles y a las reglas que hacen que un mazo sea legal. Luego entra al duelo. Gestiona tu Vitalidad, el estado del Campo Mágico y cada punto de recurso mientras lanzas hechizos, convocas criaturas y buscas el momento exacto para romper el equilibrio. Puedes jugar contra rivales controlados por la IA (cada uno con su propia preferencia estratégica) o contra otro jugador en el mismo dispositivo.
 
-- Duelo 1v1 por turnos sobre un tablero hexagonal concéntrico (Centro · Interior · Exterior · Borde).
-  Puedes ganar bajando la Vitalidad del rival a 0 **o empujándolo fuera del Círculo**.
-- Motor de recursos a doble filo: el **Kros** (maná) se recupera despacio; gastar de más te
-  empuja por debajo de tu **línea roja de sobrecalentamiento** y tus hechizos pueden corromperse.
-  El **ψ** (sintonía) es una ventana móvil: quien la abandona, se desangra.
-- Roguelike "Las Sendas": cuatro travesías (`El Peregrino`, `Los Faros`, `Nocturnis`, `La Ceniza`)
-  con mapas que se bifurcan, criaturas, élites, eventos de rol con tiradas 2d6, mercaderes,
-  cofres con reliquias y un jefe final por lugar. La Vitalidad **persiste** entre combates.
-- Coleccionismo: 200+ cartas repartidas en 7 ramas, con rarezas, cajas, sobres, polvo y forja.
-- Campeones: sistema gacha con fragmentos, niveles y estilos de IA propios.
-- Multijugador en línea P2P por WebRTC (código de sala, partida rápida, emparejamiento
-  clasificatorio por Elo), **dos jugadores en el mismo dispositivo** y torneos.
-- Perfil y credencial: XP, rangos, logros, epítetos, sellos y una credencial PNG que
-  **lleva tu progreso dentro** (comprimido y con suma de verificación) para respaldarlo.
-
-Qué lo hace raro
-----------------
-
-- Todo en un solo `index.html`: HTML, CSS, JS, arte vectorial, música y efectos
-  **sintetizados en Web Audio** (no hay ni un archivo externo). Cero dependencias, cero build.
-- Pensado para el teléfono: diseño *mobile-first*, sin scroll horizontal, sin *overflow*,
-  sin repintados innecesarios. Modo rendimiento automático en equipos modestos.
-- Cero servidores propios: la señalización en línea usa PeerJS; el resto va directo
-  entre jugadores. La clasificatoria es local, el estado se sincroniza por WebRTC.
-- Arte generado: cada carta tiene una ilustración SVG determinista (por su código),
-  con paleta de rama, motivo de familia y capas de atmósfera.
-
-Cómo jugar
-----------
-
-No hay que compilar nada. Abre `index.html` en un navegador moderno (Chrome, Firefox, Safari
-o Edge) y ya está.
-o descarga el apk y lo instala
-
+DÚR·KROS es un juego de cartas de duelos mágicos profundo, táctico y completamente jugable sin conexión. Cada partida se siente distinta porque el Arcano que llevas no es solo un conjunto de números: es una forma concreta de tocar la magia. Si te gusta construir mazos con identidad real, tomar decisiones que importan y sentir que tu magia tiene consecuencias, este duelo es para ti.
